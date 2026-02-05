@@ -1,0 +1,33 @@
+permissionset 50600 JASGeneratedPer
+{
+    Assignable = true;
+    Permissions = tabledata "JAS Candidate Application"=RIMD,
+        tabledata "JAS Cue Overview"=RIMD,
+        tabledata "JAS Designation"=RIMD,
+        tabledata "JAS Interview Committee"=RIMD,
+        tabledata "JAS Interview Location"=RIMD,
+        tabledata "JAS Mgt Setup"=RIMD,
+        tabledata "JAS Qualification"=RIMD,
+        tabledata "JAS Training Application"=RIMD,
+        tabledata "JAS Vacancy"=RIMD,
+        tabledata "JAS Department"=RIMD,
+        table "JAS Candidate Application"=X,
+        table "JAS Designation"=X,
+        table "JAS Interview Committee"=X,
+        table "JAS Interview Location"=X,
+        table "JAS Mgt Setup"=X,
+        table "JAS Qualification"=X,
+        table "JAS Training Application"=X,
+        table "JAS Vacancy"=X,
+        page "JAS Candidate Application Card"=X,
+        page "JAS Candidate Application List"=X,
+        page "JAS Designation"=X,
+        page "JAS Interview Commitee"=X,
+        page "JAS Interview Location"=X,
+        page "JAS Managment Setup"=X,
+        page "JAS Qualification List"=X,
+        page "JAS Training Application Card"=X,
+        page "JAS Training Application List"=X,
+        page "JAS Vacancy Card"=X,
+        page "JAS Vacancy List"=X;
+}
